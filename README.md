@@ -1,16 +1,14 @@
-## Hi there 👋
+## 🦉 ふくろう先輩 / Hutian-000
 
-<!--
-**Hutian-000/Hutian-000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+理工系の院生です。研究や日々の作業の面倒なところを、**Claude のスキル**でこつこつ自動化しています。
 
-Here are some ideas to get you started:
+- 🛠️ Claude スキル（SKILL.md）の設計とテンプレづくり
+- 🔗 工程を分けた自動化パイプライン（例：画像 → TikZ → Simulink）
+- 📝 ちゃんと動かして確かめたことだけを発信
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌙 Links
+- X: [@Hutian000](https://x.com/Hutian000)
+
+---
+
+<sub>Claude skills & AI automation for research workflows.</sub>
